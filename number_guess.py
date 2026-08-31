@@ -22,11 +22,13 @@ while is_running:
         else:
             print("That number is correct")
             print(f'Number of guesses: {guesses}')
+            guesses = 0
             resume = input("Do you want to play again? (Y/N)").lower()
             if resume == "y":
                     again = True
             else:
                 print("Thank you for playing")
+                is_running = False
     else:
         print("Invalid Guess. Try again.")
         print(f"Guess a number between {lowest_numb} and {highest_numb}:")
